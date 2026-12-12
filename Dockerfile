@@ -23,7 +23,7 @@ RUN CGO_ENABLED=1 go build -o wordle-six .
 
 FROM alpine:3.24
 
-RUN apk add --no-cache ca-certificates wget su-exec && \
+RUN apk upgrade --no-cache && apk add --no-cache ca-certificates wget su-exec && \
     addgroup -S appuser && adduser -S appuser -G appuser
 
 WORKDIR /app
