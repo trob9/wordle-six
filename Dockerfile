@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine3.24 AS builder
+FROM golang:1.27.5-alpine3.24 AS builder
 
 # git is needed by `go mod download` to fetch the private module github.com/trob9/pkg.
 RUN apk add --no-cache gcc musl-dev git
